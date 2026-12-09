@@ -1,6 +1,6 @@
 # symfony-mail-ds
 
-Version: 2.2.33
+Version: 2.2.34
 
 Design-system screens for symfony-mail: the development mailbox
 
