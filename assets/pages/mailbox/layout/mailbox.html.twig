@@ -72,7 +72,7 @@
     {%- set mail_items = [] -%}
     {%- for mail in mails -%}
         {%- set mail_items = mail_items | merge([{
-            title: mail.subject ?? (mailbox_domain ~ 'no_subject') | trans,
+            title: mail.subject ?: (mailbox_domain ~ 'no_subject') | trans,
             icon: mailbox_journal|default(false) and mail.status.value in ['failed', 'dropped']
                 ? 'ph:bold/warning'
                 : (mail.attachments is empty ? 'ph:bold/envelope-simple' : 'ph:bold/paperclip'),
@@ -87,6 +87,7 @@
         empty: (mailbox_domain ~ 'empty') | trans,
         state: 'mailbox.list',
         class: 'mailbox--list',
+        label: (mailbox_domain ~ 'back') | trans,
     }) }}
 {%- endblock -%}
 
