@@ -19,15 +19,15 @@ hi:
   page_icon: 'ph:bold/paper-plane-tilt'
 
 he:
-  page_title: 'מיילים שנשלחו'
+  page_title: 'דוא״לים שנשלחו'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 fa:
-  page_title: 'ایمیل‌های ارسال شده'
+  page_title: 'ایمیل‌های ارسال‌شده'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 ur:
-  page_title: 'بھیجی گئی میلیں'
+  page_title: 'بھیجے گئے میل'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 ja:
@@ -35,11 +35,11 @@ ja:
   page_icon: 'ph:bold/paper-plane-tilt'
 
 ko:
-  page_title: '보낸 편지함'
+  page_title: '보낸 메일'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 bn:
-  page_title: 'প্রেরিত মেইলস'
+  page_title: 'প্রেরিত মেইলগুলি'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 th:
@@ -47,11 +47,11 @@ th:
   page_icon: 'ph:bold/paper-plane-tilt'
 
 de:
-  page_title: 'Gesendete Nachrichten'
+  page_title: 'Gesendete Mails'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 fi:
-  page_title: 'Lähetetyt viestit'
+  page_title: 'Lähetetyt sähköpostit'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 ru:
@@ -67,11 +67,11 @@ es:
   page_icon: 'ph:bold/paper-plane-tilt'
 
 it:
-  page_title: 'Posta inviata'
+  page_title: 'Email inviati'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 pt_BR:
-  page_title: 'Emails enviados'
+  page_title: 'E-mails enviados'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 tr:
@@ -83,9 +83,9 @@ vi:
   page_icon: 'ph:bold/paper-plane-tilt'
 
 id:
-  page_title: 'Surat terkirim'
+  page_title: 'Email yang Dikirim'
   page_icon: 'ph:bold/paper-plane-tilt'
 
 nl:
-  page_title: 'Verstuurde e-mails'
+  page_title: 'Verzonden e-mails'
   page_icon: 'ph:bold/paper-plane-tilt'

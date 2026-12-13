@@ -65,90 +65,90 @@ fr:
     purge_confirm: Tous les mails de la boîte seront supprimés.
 
 zh:
-  empty: 还没有邮件。
+  empty: 目前没有邮件。
   back: Mails
-  body_not_kept: 邮件内容未保留——包含链接或代码的邮件通常不会保留。
+  body_not_kept: 其内容未被保存——带有链接或代码的邮件内容从不保存。
   status:
     sent: 已发送
     failed: 发送失败
     dropped: 未发送，没有收件人收到邮件
     pending: 发送中断
-  not_found: 这封邮件不再邮箱中。
-  no_subject: （无主题）
-  no_name: （无发件人）
+  not_found: 此邮件不再收件箱中。
+  no_subject: (无主题)
+  no_name: (无名称)
   filter:
     all: 所有收件人
   field:
     from: 发件人
     to: 收件人
     cc: 抄送
-    delivered_to: 投递至
+    delivered_to: 已送达
     date: 日期
-    reply_to: 回复
+    reply_to: 回复至
     status: 状态
     links: 链接
     attachments: 附件
   action:
-    raw: '下载 .eml 文件'
+    raw: '下载 .eml'
   dev:
     marker: 开发
-    title: '开发邮箱 — 不是应用的一部分'
-    intro: 一个开发和测试工具，在生产环境中缺失。它显示了该应用发送的邮件，最新的在前；这些邮件都没有离开机器。真实用户会在他们自己的邮箱中收到邮件。
+    title: '开发邮箱 - 不属于应用程序'
+    intro: 一个开发和测试工具，生产环境中不存在。它显示了该应用程序发送的邮件，最新的在前；没有邮件离开机器。真实用户会在自己的邮箱中收到邮件。
     purge: 清空邮箱
     purge_confirm: 邮箱中的所有邮件将被删除。
 
 ar:
-  empty: 'لا توجد رسائل بعد.'
+  empty: 'لا توجد رسائل حاليًا.'
   back: Mails
-  body_not_kept: 'لم يتم الاحتفاظ بمحتواه - البريد الذي يحمل رابطًا أو رمزًا لا يتم الاحتفاظ به أبدًا.'
+  body_not_kept: 'لم يتم الاحتفاظ بمحتواها - فمحتوى الرسائل التي تحتوي على رابط أو رمز لا يتم الاحتفاظ به أبدًا.'
   status:
     sent: 'تم الإرسال'
     failed: فشل
-    dropped: 'لم يتم الإرسال، لم يستلم أي مستلم البريد'
-    pending: 'تم إيقاف الإرسال'
-  not_found: 'هذه الرسالة لم تعد موجودة في صندوق البريد.'
+    dropped: 'لم يتم الإرسال، لم يتلق أي مستلم رسالة'
+    pending: 'الإرسال متوقف'
+  not_found: 'لم تعد هذه الرسالة موجودة في الصندوق.'
   no_subject: '(بدون موضوع)'
   no_name: '(بدون اسم)'
   filter:
-    all: 'كل المستلمين'
+    all: 'جميع المستلمين'
   field:
     from: من
     to: إلى
     cc: نسخة
     delivered_to: 'تم التسليم إلى'
     date: التاريخ
-    reply_to: 'الرد على'
+    reply_to: 'رد على'
     status: الحالة
-    links: الروابط
-    attachments: المرفقات
+    links: روابط
+    attachments: مرفقات
   action:
-    raw: 'تحميل ملف .eml'
+    raw: 'تنزيل .eml'
   dev:
     marker: dev
-    title: 'صندوق بريد التطوير - ليس جزءًا من التطبيق'
-    intro: 'أداة للتطوير والاختبار، غير موجودة في الإنتاج. تظهر الرسائل التي أرسلها هذا التطبيق، الأحدث أولاً؛ لم يغادر أي منها الجهاز. المستخدمون الحقيقيون يتلقون رسائلهم في صندوق بريدهم الخاص.'
-    purge: 'تفريغ صندوق البريد'
-    purge_confirm: 'ستتم حذف كل رسالة في صندوق البريد.'
+    title: 'صندوق البريد للتطوير - لا يعد جزءًا من التطبيق'
+    intro: 'أداة للتطوير والاختبار، غير متاحة في الإنتاج. تعرض الرسائل المرسلة من هذا التطبيق، الأحدث أولاً؛ لم يغادر أي منها الجهاز. المستخدمون الحقيقيون يتلقون رسائلهم في صندوقهم الخاص.'
+    purge: 'إفراغ الصندوق'
+    purge_confirm: 'سيتم حذف جميع الرسائل من الصندوق.'
 
 hi:
-  empty: 'अभी तक कोई मेल नहीं है।'
+  empty: 'अभी कोई मेल नहीं है।'
   back: Mails
-  body_not_kept: 'इसका शरीर नहीं रखा गया — एक मेल जिसमें लिंक या कोड होता है, उसे कभी नहीं रखा जाता।'
+  body_not_kept: 'इसका सामग्री सहेजा नहीं गया — लिंक या कोड वाला मेल कभी नहीं सहेजा जाता है।'
   status:
     sent: 'भेजा गया'
     failed: असफल
-    dropped: 'भेजा नहीं गया, कोई प्राप्तकर्ता मेल प्राप्त नहीं करता'
-    pending: 'भेजना बाधित हुआ'
-  not_found: 'यह मेल अब मेलबॉक्स में नहीं है।'
-  no_subject: '(कोई विषय नहीं)'
-  no_name: '(कोई नाम नहीं)'
+    dropped: 'नहीं भेजा गया, कोई प्राप्तकर्ता मेल प्राप्त नहीं करता'
+    pending: 'भेजना रुका हुआ'
+  not_found: 'यह मेल अब इनबॉक्स में नहीं है।'
+  no_subject: '(बिना विषय)'
+  no_name: '(बिना नाम)'
   filter:
-    all: 'हर प्राप्तकर्ता'
+    all: 'सभी प्राप्तकर्ता'
   field:
     from: से
     to: को
     cc: प्रतिलिपि
-    delivered_to: 'डिलीवर किया गया'
+    delivered_to: 'प्राप्त किया गया'
     date: तारीख
     reply_to: 'उत्तर दें'
     status: स्थिति
@@ -158,23 +158,23 @@ hi:
     raw: '.eml डाउनलोड करें'
   dev:
     marker: dev
-    title: 'विकास मेलबॉक्स — अनुप्रयोग का हिस्सा नहीं'
-    intro: 'एक विकास और परीक्षण उपकरण, उत्पादन में अनुपस्थित। यह उन मेल को दिखाता है जो इस अनुप्रयोग ने भेजे, सबसे नए पहले; इनमें से कोई भी मशीन से बाहर नहीं गया। असली उपयोगकर्ता अपने मेल अपने मेलबॉक्स में प्राप्त करते हैं।'
-    purge: 'मेलबॉक्स को खाली करें'
-    purge_confirm: 'मेलबॉक्स में हर मेल हटा दिया जाएगा।'
+    title: 'डेवलपमेंट मेलबॉक्स — एप्लिकेशन का हिस्सा नहीं'
+    intro: 'एक विकास और परीक्षण उपकरण, उत्पादन में अनुपस्थित। यह इस एप्लिकेशन द्वारा भेजे गए मेल दिखाता है, सबसे हाल के पहले; कोई भी मशीन से बाहर नहीं गया। असली उपयोगकर्ता अपने मेल अपनी खुद की इनबॉक्स में प्राप्त करते हैं।'
+    purge: 'बॉक्स को खाली करें'
+    purge_confirm: 'बॉक्स के सभी मेल हटा दिए जाएंगे।'
 
 he:
-  empty: 'עדיין אין דואר.'
+  empty: 'אין מיילים כרגע.'
   back: Mails
-  body_not_kept: 'הגוף שלו לא נשמר — דוא״ל שמכיל קישור או קוד אף פעם לא נשמר.'
+  body_not_kept: 'התוכן שלו לא נשמר — תוכן של מייל המכיל קישור או קוד לא נשמר לעולם.'
   status:
     sent: נשלח
     failed: נכשל
-    dropped: 'לא נשלח, לאף נמען לא התקבל דוא״ל'
+    dropped: 'לא נשלח, אף נמען לא מקבל מייל'
     pending: 'שליחה הופסקה'
-  not_found: 'דואר זה כבר לא בתיבת הדואר.'
-  no_subject: '(אין נושא)'
-  no_name: '(אין שם)'
+  not_found: 'המייל הזה כבר לא בתיבה.'
+  no_subject: '(בלי נושא)'
+  no_name: '(בלי שם)'
   filter:
     all: 'כל הנמענים'
   field:
@@ -188,28 +188,28 @@ he:
     links: קישורים
     attachments: 'קבצים מצורפים'
   action:
-    raw: 'להוריד את .eml'
+    raw: 'להוריד את ה-.eml'
   dev:
     marker: dev
-    title: 'תיבת דואר לפיתוח — לא חלק מהיישום'
-    intro: 'כלי לפיתוח ולבדיקה, חסר בגרסה החיה. הוא מציג את המיילים שהיישום הזה שלח, מהחדש לישן; אף אחד מהם לא עזב את המחשב. משתמשים אמיתיים מקבלים את שלהם בתיבת הדואר שלהם.'
-    purge: 'רוקן את תיבת הדואר'
-    purge_confirm: 'כל מייל בתיבת הדואר יימחק.'
+    title: 'תיבת מייל לפיתוח — לא חלק מהיישום'
+    intro: 'כלי לפיתוח ובדיקות, לא קיים בייצור. הוא מציג את המיילים שנשלחו על ידי היישום הזה, מהכי חדשים קודם; אף אחד לא עזב את המחשב. המשתמשים האמיתיים מקבלים את שלהם בתיבת המייל האישית שלהם.'
+    purge: 'רוקן את התיבה'
+    purge_confirm: 'כל המיילים בתיבה יימחקו.'
 
 fa:
-  empty: 'هنوز هیچ ایمیلی وجود ندارد.'
+  empty: 'هیچ ایمیلی در حال حاضر وجود ندارد.'
   back: Mails
-  body_not_kept: 'بدن آن نگهداری نشد - یک ایمیل حاوی لینک یا کد هرگز نگهداری نمی‌شود.'
+  body_not_kept: 'محتوای آن حفظ نشده است — محتوای ایمیلی که شامل لینک یا کد باشد هرگز حفظ نمی‌شود.'
   status:
     sent: 'ارسال شده'
     failed: ناموفق
-    dropped: 'ارسال نشده، هیچ گیرنده‌ای ایمیل را دریافت نکرد'
+    dropped: 'ارسال نشده، هیچ گیرنده‌ای ایمیل را دریافت نمی‌کند'
     pending: 'ارسال متوقف شده'
-  not_found: 'این ایمیل دیگر در صندوق ورودی نیست.'
+  not_found: 'این ایمیل دیگر در صندوق نیست.'
   no_subject: '(بدون موضوع)'
   no_name: '(بدون نام)'
   filter:
-    all: 'هر گیرنده‌ای'
+    all: 'همه گیرندگان'
   field:
     from: از
     to: به
@@ -225,31 +225,31 @@ fa:
   dev:
     marker: توسعه‌دهنده
     title: 'صندوق ایمیل توسعه — بخشی از برنامه نیست'
-    intro: 'یک ابزار توسعه و آزمایش، که در تولید وجود ندارد. این ایمیل‌هایی را که این برنامه ارسال کرده نشان می‌دهد، جدیدترین‌ها در ابتدا؛ هیچ‌کدام از آن‌ها از دستگاه خارج نشده است. کاربران واقعی ایمیل‌های خود را در صندوق ورودی خود دریافت می‌کنند.'
-    purge: 'صندوق ورودی را خالی کن'
-    purge_confirm: 'هر ایمیل در صندوق ورودی حذف خواهد شد.'
+    intro: 'ابزاری برای توسعه و آزمایش، که در تولید وجود ندارد. این ایمیل‌های ارسال شده توسط این برنامه را نشان می‌دهد، جدیدترین‌ها اول؛ هیچ‌کدام از ماشین خارج نشده‌اند. کاربران واقعی ایمیل‌های خود را در صندوق شخصی خود دریافت می‌کنند.'
+    purge: 'خالی کردن صندوق'
+    purge_confirm: 'تمام ایمیل‌های صندوق حذف خواهند شد.'
 
 ur:
-  empty: 'ابھی کوئی میل نہیں۔'
+  empty: 'اس وقت کوئی ای میل نہیں۔'
   back: Mails
-  body_not_kept: 'اس کا مواد محفوظ نہیں کیا گیا - ایک میل جس میں لنک یا کوڈ ہوتا ہے کبھی بھی محفوظ نہیں ہوتا۔'
+  body_not_kept: 'اس کا مواد محفوظ نہیں کیا گیا — ایک ای میل جس میں کوئی لنک یا کوڈ ہو، کبھی بھی محفوظ نہیں ہوتا۔'
   status:
     sent: 'بھیج دیا گیا'
     failed: ناکام
-    dropped: 'نہیں بھیجا گیا، کوئی وصول کنندہ میل وصول نہیں کرتا'
+    dropped: 'نہیں بھیجا گیا، کوئی وصول کنندہ ای میل نہیں وصول کر رہا'
     pending: 'بھیجنا روک دیا گیا'
-  not_found: 'یہ میل اب میل باکس میں موجود نہیں ہے۔'
-  no_subject: '(کوئی مضمون نہیں)'
-  no_name: '(کوئی نام نہیں)'
+  not_found: 'یہ ای میل اب باکس میں نہیں ہے۔'
+  no_subject: '(بغیر موضوع)'
+  no_name: '(بغیر نام)'
   filter:
-    all: 'ہر وصول کنندہ'
+    all: 'تمام وصول کنندگان'
   field:
     from: سے
-    to: کو
+    to: تک
     cc: 'سی سی'
-    delivered_to: 'پہنچایا گیا'
+    delivered_to: 'پہنچا ہوا'
     date: تاریخ
-    reply_to: 'جواب دیں'
+    reply_to: 'جواب دینے کے لئے'
     status: حیثیت
     links: لنکس
     attachments: منسلکات
@@ -257,21 +257,21 @@ ur:
     raw: '.eml ڈاؤن لوڈ کریں'
   dev:
     marker: dev
-    title: 'ترقیاتی میل باکس — ایپلیکیشن کا حصہ نہیں'
-    intro: 'یہ ایک ترقیاتی اور جانچ کا ٹول ہے، پیداوار میں موجود نہیں۔ یہ میلیں دکھاتا ہے جو اس ایپلیکیشن نے بھیجی، تازہ ترین پہلے؛ ان میں سے کوئی بھی مشین سے باہر نہیں گئی۔ حقیقی صارفین اپنی میلیں اپنے میل باکس میں وصول کرتے ہیں۔'
-    purge: 'میل باکس خالی کریں'
-    purge_confirm: 'میل باکس میں موجود ہر میل حذف کر دی جائے گی۔'
+    title: 'ترقیاتی ای میل باکس — ایپلیکیشن کا حصہ نہیں ہے'
+    intro: 'ایک ترقیاتی اور ٹیسٹ کا ٹول، پیداوار میں موجود نہیں۔ یہ ایپلیکیشن کے ذریعے بھیجے گئے ای میلز کو دکھاتا ہے، سب سے حالیہ پہلے؛ کوئی بھی مشین چھوڑ کر نہیں گیا۔ حقیقی صارفین اپنے ای میلز اپنی اپنی باکس میں وصول کرتے ہیں۔'
+    purge: 'باکس خالی کریں'
+    purge_confirm: 'باکس میں موجود تمام ای میلز حذف کر دی جائیں گی۔'
 
 ja:
-  empty: まだメールはありません。
+  empty: 現在、メールはありません。
   back: Mails
-  body_not_kept: 'その本文は保持されていません — リンクやコードを含むメールは常に保持されません。'
+  body_not_kept: 'その内容は保存されていません — リンクまたはコードを含むメールの内容は決して保存されません。'
   status:
     sent: 送信済み
-    failed: 失敗しました
-    dropped: 送信されていません、受取人はメールを受け取りません
-    pending: 送信が中断されました
-  not_found: このメールはもはや受信トレイにはありません。
+    failed: 失敗
+    dropped: 未送信、受信者はメールを受け取っていません
+    pending: 送信中断
+  not_found: このメールはもうボックスにありません。
   no_subject: (件名なし)
   no_name: (名前なし)
   filter:
@@ -290,21 +290,21 @@ ja:
     raw: .emlをダウンロード
   dev:
     marker: dev
-    title: '開発用メールボックス — アプリケーションの一部ではありません'
-    intro: '本番環境には存在しない開発およびテストツールです。このアプリケーションが送信したメールを最新のものから表示します; どれも機械の外には出ていません。実際のユーザーは自分の受信トレイで受け取ります。'
-    purge: 受信トレイを空にする
-    purge_confirm: 受信トレイ内のすべてのメールが削除されます。
+    title: '開発用メールボックス — アプリの一部ではありません'
+    intro: 開発とテスト用のツールで、運用環境には存在しません。このアプリから送信されたメールを、最新のものから表示します；どれもマシンを出ていません。本物のユーザーは自分のボックスで受け取ります。
+    purge: ボックスを空にする
+    purge_confirm: ボックス内のすべてのメールが削除されます。
 
 ko:
-  empty: '아직 메일이 없습니다.'
+  empty: '현재 메일이 없습니다.'
   back: Mails
-  body_not_kept: '본문이 보존되지 않았습니다 — 링크나 코드를 포함한 메일은 보존되지 않습니다.'
+  body_not_kept: '메일의 내용은 보존되지 않았습니다 — 링크나 코드가 포함된 메일의 내용은 절대 보존되지 않습니다.'
   status:
     sent: 전송됨
     failed: '전송 실패'
-    dropped: '전송되지 않았습니다, 수신자가 메일을 받지 못했습니다'
-    pending: '전송 중단됨'
-  not_found: '이 메일은 더 이상 받은 편지함에 없습니다.'
+    dropped: '전송되지 않음, 수신자가 메일을 받지 않습니다'
+    pending: '전송 중단'
+  not_found: '이 메일은 더 이상 사서함에 없습니다.'
   no_subject: '(제목 없음)'
   no_name: '(이름 없음)'
   filter:
@@ -313,75 +313,75 @@ ko:
     from: '보낸 사람'
     to: '받는 사람'
     cc: 참조
-    delivered_to: '배달된 곳'
+    delivered_to: 전달됨
     date: 날짜
-    reply_to: 회신
+    reply_to: 답장하기
     status: 상태
     links: 링크
-    attachments: 첨부파일
+    attachments: '첨부 파일'
   action:
     raw: '.eml 다운로드'
   dev:
     marker: dev
-    title: '개발용 메일박스 — 애플리케이션의 일부가 아님'
-    intro: '생산 환경에는 없는 개발 및 테스트 도구입니다. 이 애플리케이션이 보낸 메일을 최신 순으로 보여줍니다; 이 메일은 모두 기계에서 나가지 않았습니다. 실제 사용자는 자신의 받은 편지함에서 메일을 받습니다.'
-    purge: '메일박스 비우기'
-    purge_confirm: '메일박스의 모든 메일이 삭제됩니다.'
+    title: '개발자 메일함 — 애플리케이션의 일부가 아님'
+    intro: '생산 환경에는 없는 개발 및 테스트 도구입니다. 이 애플리케이션에서 발송된 메일을 최근 순으로 보여줍니다; 어떤 것도 기계를 떠나지 않았습니다. 실제 사용자들은 자신의 사서함에서 메일을 받습니다.'
+    purge: '메일함 비우기'
+    purge_confirm: '메일함의 모든 메일이 삭제됩니다.'
 
 bn:
-  empty: 'আরো কোনো মেইল নেই।'
+  empty: 'এখন পর্যন্ত কোনো ইমেল নেই।'
   back: Mails
-  body_not_kept: 'এর শরীর রাখা হয়নি — একটি লিংক বা কোড বহনকারী মেইল কখনও রাখা হয় না।'
+  body_not_kept: 'এর বিষয়বস্তু সংরক্ষিত হয়নি — একটি লিঙ্ক বা কোড সংবলিত ইমেলের বিষয়বস্তু কখনোই সংরক্ষিত হয় না।'
   status:
-    sent: 'পাঠানো হয়েছে'
+    sent: প্রেরিত
     failed: ব্যর্থ
-    dropped: 'পাঠানো হয়নি, কোন প্রাপক মেইল পায়নি'
-    pending: 'পাঠানো বন্ধ হয়েছে'
-  not_found: 'এই মেইলটি আর মেইলবক্সে নেই।'
-  no_subject: '(বিষয় নেই)'
+    dropped: 'প্রেরিত হয়নি, কোনো প্রাপক ইমেল পাচ্ছে না'
+    pending: 'প্রেরণ বন্ধ করা হয়েছে'
+  not_found: 'এই ইমেল আর বাক্সে নেই।'
+  no_subject: '(বিষয় নেই)'
   no_name: '(নাম নেই)'
   filter:
-    all: 'প্রত্যেক প্রাপক'
+    all: 'সব প্রাপক'
   field:
     from: প্রেরক
-    to: প্রাপক
+    to: 'প্রাপকের কাছে'
     cc: সিসি
-    delivered_to: 'বিতরণ করা হয়েছে'
+    delivered_to: 'প্রাপ্ত হয়েছে'
     date: তারিখ
-    reply_to: 'প্রত্যুত্তর দিন'
-    status: অবস্থা
-    links: লিঙ্কগুলি
+    reply_to: 'জবাব দিতে'
+    status: স্ট্যাটাস
+    links: লিঙ্ক
     attachments: সংযুক্তি
   action:
     raw: '.eml ডাউনলোড করুন'
   dev:
     marker: dev
-    title: 'ডেভেলপমেন্ট মেইলবক্স — অ্যাপ্লিকেশনের অংশ নয়'
-    intro: 'একটি উন্নয়ন ও পরীক্ষার সরঞ্জাম, উৎপাদনে অনুপস্থিত। এটি দেখায় মেইলগুলি যা এই অ্যাপ্লিকেশন পাঠিয়েছে, নতুন থেকে পুরনো; এর মধ্যে কোনোটি মেশিনটি ছেড়ে যায়নি। প্রকৃত ব্যবহারকারীরা তাদের নিজস্ব মেইলবক্সে তাদের মেইল পান।'
-    purge: 'মেইলবক্স খালি করুন'
-    purge_confirm: 'মেইলবক্সের প্রতিটি মেইল মুছে ফেলা হবে।'
+    title: 'ডেভেলপমেন্ট মেইলবক্স — অ্যাপ্লিকেশনে অন্তর্ভুক্ত নয়'
+    intro: 'একটি ডেভেলপমেন্ট এবং টেস্টিং টুল, উৎপাদনে নেই। এটি এই অ্যাপ্লিকেশন দ্বারা প্রেরিত ইমেলগুলি দেখায়, সর্বশেষগুলো আগে; কোনোটি মেশিনটি ছাড়েনি। প্রকৃত ব্যবহারকারীরা তাদের নিজেদের বাক্সে তাদের ইমেলগুলি পান।'
+    purge: 'বাক্স খালি করুন'
+    purge_confirm: 'বাক্সের সব ইমেল মুছে ফেলা হবে।'
 
 th:
-  empty: ยังไม่มีอีเมล
+  empty: ไม่มีอีเมลในขณะนี้
   back: Mails
-  body_not_kept: 'ไม่เก็บเนื้อหา — อีเมลที่มีลิงก์หรือรหัสจะไม่ถูกเก็บไว้'
+  body_not_kept: 'เนื้อหาไม่ได้ถูกเก็บรักษา — เนื้อหาของอีเมลที่มีลิงก์หรือรหัสจะไม่ถูกเก็บรักษาเสมอไป'
   status:
     sent: ส่งแล้ว
-    failed: ส่งไม่สำเร็จ
-    dropped: 'ไม่ได้ส่ง ไม่มีผู้รับได้รับอีเมล'
-    pending: การส่งถูกขัดจังหวะ
+    failed: ล้มเหลว
+    dropped: 'ไม่ได้ส่ง ไม่มีผู้รับคนใดได้รับอีเมล'
+    pending: การส่งถูกระงับ
   not_found: อีเมลนี้ไม่มีในกล่องจดหมายอีกต่อไป
-  no_subject: (ไม่มีหัวข้อ)
+  no_subject: (ไม่มีหัวเรื่อง)
   no_name: (ไม่มีชื่อ)
   filter:
-    all: ผู้รับทุกคน
+    all: ผู้รับทั้งหมด
   field:
     from: จาก
     to: ถึง
     cc: Cc
-    delivered_to: จัดส่งถึง
+    delivered_to: ส่งถึง
     date: วันที่
-    reply_to: ตอบกลับถึง
+    reply_to: ตอบกลับที่
     status: สถานะ
     links: ลิงก์
     attachments: ไฟล์แนบ
@@ -389,25 +389,25 @@ th:
     raw: 'ดาวน์โหลด .eml'
   dev:
     marker: dev
-    title: 'กล่องจดหมายพัฒนา — ไม่เป็นส่วนหนึ่งของแอปพลิเคชัน'
-    intro: 'เครื่องมือพัฒนาและทดสอบ ที่ไม่มีในสภาพการผลิต แสดงอีเมลที่แอปพลิเคชันนี้ส่ง โดยเรียงตามลำดับใหม่สุด; ไม่มีอีเมลใดออกจากเครื่อง ผู้ใช้จริงจะได้รับอีเมลของตนในกล่องจดหมายของตนเอง'
-    purge: ลบกล่องจดหมาย
-    purge_confirm: อีเมลทุกฉบับในกล่องจดหมายจะถูกลบออก
+    title: 'กล่องจดหมายสำหรับพัฒนา — ไม่ใช่ส่วนหนึ่งของแอปพลิเคชัน'
+    intro: 'เครื่องมือสำหรับการพัฒนาและทดสอบ ไม่มีในสภาพการผลิต แสดงอีเมลที่ส่งโดยแอปพลิเคชันนี้ โดยเรียงจากล่าสุดไปหาเก่า ไม่มีอีเมลใดออกจากเครื่อง ผู้ใช้จริงจะได้รับอีเมลในกล่องของตนเอง'
+    purge: ล้างกล่องจดหมาย
+    purge_confirm: อีเมลทั้งหมดในกล่องจะถูกลบออก
 
 de:
-  empty: 'Noch keine E-Mails.'
+  empty: 'Derzeit keine E-Mails vorhanden.'
   back: Mails
-  body_not_kept: 'Der Inhalt wurde nicht gespeichert – eine E-Mail mit einem Link oder einem Code wird niemals gespeichert.'
+  body_not_kept: 'Der Inhalt wurde nicht gespeichert – der einer E-Mail mit einem Link oder einem Code wird niemals gespeichert.'
   status:
     sent: Gesendet
-    failed: Fehlgeschlagen
+    failed: Fehler
     dropped: 'Nicht gesendet, kein Empfänger erhält die E-Mail'
     pending: 'Versand unterbrochen'
   not_found: 'Diese E-Mail befindet sich nicht mehr im Postfach.'
   no_subject: '(kein Betreff)'
   no_name: '(kein Name)'
   filter:
-    all: 'Jeder Empfänger'
+    all: 'Alle Empfänger'
   field:
     from: Von
     to: An
@@ -419,35 +419,35 @@ de:
     links: Links
     attachments: Anhänge
   action:
-    raw: 'Die .eml herunterladen'
+    raw: '.eml herunterladen'
   dev:
     marker: dev
-    title: 'Entwicklungspostfach — kein Teil der Anwendung'
-    intro: 'Ein Entwicklungs- und Testwerkzeug, das in der Produktion nicht vorhanden ist. Es zeigt die E-Mails, die diese Anwendung gesendet hat, die neueste zuerst; keine von ihnen hat die Maschine verlassen. Echte Benutzer erhalten ihre in ihrem eigenen Postfach.'
+    title: 'Entwicklungs-Postfach – gehört nicht zur Anwendung'
+    intro: 'Ein Entwicklungs- und Testwerkzeug, das in der Produktion nicht vorhanden ist. Es zeigt die von dieser Anwendung gesendeten E-Mails, die neuesten zuerst; keine hat die Maschine verlassen. Die echten Benutzer erhalten ihre in ihrem eigenen Postfach.'
     purge: 'Postfach leeren'
-    purge_confirm: 'Jede E-Mail im Postfach wird gelöscht.'
+    purge_confirm: 'Alle E-Mails im Postfach werden gelöscht.'
 
 fi:
-  empty: 'Ei vielä postia.'
+  empty: 'Ei sähköposteja tällä hetkellä.'
   back: Mails
-  body_not_kept: 'Sen sisältöä ei säilytetty — sähköpostia, joka sisältää linkin tai koodin, ei koskaan säilytetä.'
+  body_not_kept: 'Sen sisältöä ei ole säilytetty — sähköpostin, joka sisältää linkin tai koodin, sisältöä ei koskaan säilytetä.'
   status:
     sent: Lähetetty
-    failed: Epäonnistui
-    dropped: 'Ei lähetetty, vastaanottaja ei saa sähköpostia'
+    failed: 'Epät onnistui'
+    dropped: 'Ei lähetetty, kukaan vastaanottajista ei saa sähköpostia'
     pending: 'Lähetys keskeytetty'
-  not_found: 'Tätä postia ei ole enää postilaatikossa.'
-  no_subject: '(ei aihetta)'
-  no_name: '(ei nimeä)'
+  not_found: 'Tätä sähköpostia ei ole enää laatikossa.'
+  no_subject: '(ilman aihetta)'
+  no_name: '(ilman nimeä)'
   filter:
-    all: 'Jokainen vastaanottaja'
+    all: 'Kaikki vastaanottajat'
   field:
     from: Lähettäjä
     to: Vastaanottaja
     cc: Cc
-    delivered_to: Toimitettu
+    delivered_to: 'Toimitettu osoitteeseen'
     date: Päivämäärä
-    reply_to: Vastaa
+    reply_to: 'Vastaa osoitteeseen'
     status: Tila
     links: Linkit
     attachments: Liitteet
@@ -455,30 +455,30 @@ fi:
     raw: 'Lataa .eml'
   dev:
     marker: dev
-    title: 'Kehityspostilaatikko — ei osa sovellusta'
-    intro: 'Kehitys- ja testityökalu, jota ei ole tuotannossa. Se näyttää tämän sovelluksen lähettämät sähköpostit, uusimmat ensin; mikään niistä ei lähtenyt koneelta. Oikeat käyttäjät saavat omansa omaan postilaatikkoonsa.'
-    purge: 'Tyhjennä postilaatikko'
-    purge_confirm: 'Kaikki postit postilaatikossa poistetaan.'
+    title: 'Kehityssähköposti — ei osa sovellusta'
+    intro: 'Kehitys- ja testityökalu, joka ei ole käytössä tuotannossa. Se näyttää tämän sovelluksen lähettämät sähköpostit, uusimmat ensin; mikään ei ole lähtenyt koneelta. Oikeat käyttäjät saavat omansa omaan laatikkoonsa.'
+    purge: 'Tyhjennä laatikko'
+    purge_confirm: 'Kaikki laatikon sähköpostit poistetaan.'
 
 ru:
-  empty: 'Почты еще нет.'
+  empty: 'Пока нет писем.'
   back: Mails
-  body_not_kept: 'Его тело не было сохранено — письмо с ссылкой или кодом никогда не сохраняется.'
+  body_not_kept: 'Содержимое не было сохранено — содержимое письма с ссылкой или кодом никогда не сохраняется.'
   status:
     sent: Отправлено
-    failed: 'Не удалось'
-    dropped: 'Не отправлено, ни один получатель не получил письмо'
+    failed: Ошибка
+    dropped: 'Не отправлено, ни один получатель не получает письмо'
     pending: 'Отправка прервана'
-  not_found: 'Это письмо больше не в почтовом ящике.'
+  not_found: 'Это письмо больше не в папке.'
   no_subject: '(без темы)'
   no_name: '(без имени)'
   filter:
-    all: 'Каждый получатель'
+    all: 'Все получатели'
   field:
     from: От
     to: Кому
     cc: Копия
-    delivered_to: 'Доставлено в'
+    delivered_to: Доставлено
     date: Дата
     reply_to: 'Ответить на'
     status: Статус
@@ -488,23 +488,23 @@ ru:
     raw: 'Скачать .eml'
   dev:
     marker: dev
-    title: 'Почтовый ящик разработчика — не часть приложения'
-    intro: 'Инструмент для разработки и тестирования, отсутствующий в производственной среде. Он показывает письма, отправленные этим приложением, начиная с самых новых; ни одно из них не покинуло машину. Реальные пользователи получают свои письма в своем почтовом ящике.'
+    title: 'Почтовый ящик для разработчиков — не является частью приложения'
+    intro: 'Инструмент для разработки и тестирования, отсутствующий в производственной среде. Показывает письма, отправленные этим приложением, сначала самые последние; ни одно не покинуло машину. Настоящие пользователи получают свои письма в своем собственном почтовом ящике.'
     purge: 'Очистить почтовый ящик'
-    purge_confirm: 'Все письма в почтовом ящике будут удалены.'
+    purge_confirm: 'Все письма из почтового ящика будут удалены.'
 
 pl:
-  empty: 'Brak wiadomości.'
+  empty: 'Brak wiadomości e-mail na razie.'
   back: Mails
-  body_not_kept: 'Jego treść nie została zachowana — wiadomość z linkiem lub kodem nigdy nie jest.'
+  body_not_kept: 'Jej zawartość nie została zachowana — zawartość wiadomości e-mail z linkiem lub kodem nigdy nie jest zachowywana.'
   status:
     sent: Wysłano
     failed: Niepowodzenie
-    dropped: 'Nie wysłano, żaden odbiorca nie otrzymuje wiadomości'
-    pending: 'Wysyłanie przerwane'
-  not_found: 'Ta wiadomość nie znajduje się już w skrzynce odbiorczej.'
-  no_subject: '(brak tematu)'
-  no_name: '(brak nazwy)'
+    dropped: 'Nie wysłano, żaden odbiorca nie otrzymuje wiadomości e-mail'
+    pending: 'Wysyłanie wstrzymane'
+  not_found: 'Ta wiadomość e-mail nie znajduje się już w skrzynce.'
+  no_subject: '(bez tematu)'
+  no_name: '(bez nazwy)'
   filter:
     all: 'Wszyscy odbiorcy'
   field:
@@ -513,7 +513,7 @@ pl:
     cc: DW
     delivered_to: 'Dostarczono do'
     date: Data
-    reply_to: 'Odpowiedz na'
+    reply_to: 'Odpowiedz do'
     status: Status
     links: Linki
     attachments: Załączniki
@@ -521,58 +521,58 @@ pl:
     raw: 'Pobierz .eml'
   dev:
     marker: dev
-    title: 'Skrzynka deweloperska — nie część aplikacji'
-    intro: 'Narzędzie do rozwoju i testowania, nieobecne w produkcji. Pokazuje wiadomości, które ta aplikacja wysłała, najnowsze na górze; żadna z nich nie opuściła maszyny. Prawdziwi użytkownicy otrzymują swoje w swoich własnych skrzynkach odbiorczych.'
-    purge: 'Opróżnij skrzynkę odbiorczą'
-    purge_confirm: 'Każda wiadomość w skrzynce odbiorczej zostanie usunięta.'
+    title: 'Skrzynka pocztowa dewelopera — nie jest częścią aplikacji'
+    intro: 'Narzędzie do rozwoju i testowania, nieobecne w produkcji. Pokazuje wiadomości e-mail wysyłane przez tę aplikację, najnowsze na początku; żadna nie opuściła maszyny. Prawdziwi użytkownicy otrzymują swoje w swojej własnej skrzynce.'
+    purge: 'Opróżnij skrzynkę'
+    purge_confirm: 'Wszystkie wiadomości e-mail w skrzynce zostaną usunięte.'
 
 es:
-  empty: 'No hay correo todavía.'
+  empty: 'No hay correos por el momento.'
   back: Mails
-  body_not_kept: 'Su cuerpo no se mantuvo — un correo que lleva un enlace o un código nunca se conserva.'
+  body_not_kept: 'Su contenido no se ha guardado — el de un correo con un enlace o un código nunca se guarda.'
   status:
     sent: Enviado
     failed: Fallido
     dropped: 'No enviado, ningún destinatario recibe el correo'
     pending: 'Envío interrumpido'
-  not_found: 'Este correo ya no está en la bandeja de entrada.'
+  not_found: 'Este correo ya no está en la bandeja.'
   no_subject: '(sin asunto)'
   no_name: '(sin nombre)'
   filter:
     all: 'Todos los destinatarios'
   field:
     from: De
-    to: Para
+    to: A
     cc: Cc
     delivered_to: 'Entregado a'
     date: Fecha
     reply_to: 'Responder a'
     status: Estado
     links: Enlaces
-    attachments: Adjuntos
+    attachments: 'Archivos adjuntos'
   action:
     raw: 'Descargar el .eml'
   dev:
     marker: dev
     title: 'Bandeja de entrada de desarrollo — no forma parte de la aplicación'
-    intro: 'Una herramienta de desarrollo y prueba, ausente en producción. Muestra los correos que esta aplicación envió, el más nuevo primero; ninguno salió de la máquina. Los usuarios reales reciben los suyos en su propia bandeja de entrada.'
-    purge: 'Vaciar la bandeja de entrada'
-    purge_confirm: 'Todos los correos en la bandeja de entrada serán eliminados.'
+    intro: 'Una herramienta de desarrollo y prueba, ausente en producción. Muestra los correos enviados por esta aplicación, los más recientes primero; ninguno ha salido de la máquina. Los verdaderos usuarios reciben los suyos en su propia bandeja.'
+    purge: 'Vaciar la bandeja'
+    purge_confirm: 'Todos los correos de la bandeja serán eliminados.'
 
 it:
-  empty: 'Nessuna mail ancora.'
+  empty: 'Nessuna email per il momento.'
   back: Mails
-  body_not_kept: 'Il suo corpo non è stato mantenuto — una mail contenente un link o un codice non lo è mai.'
+  body_not_kept: "Il suo contenuto non è stato conservato — quello di un'email contenente un link o un codice non viene mai conservato."
   status:
     sent: Inviato
     failed: Fallito
-    dropped: 'Non inviato, nessun destinatario riceve la mail'
+    dropped: "Non inviato, nessun destinatario riceve l'email"
     pending: 'Invio interrotto'
-  not_found: 'Questa mail non è più nella casella di posta.'
-  no_subject: '(nessun oggetto)'
-  no_name: '(nessun nome)'
+  not_found: 'Questa email non è più nella casella.'
+  no_subject: '(senza oggetto)'
+  no_name: '(senza nome)'
   filter:
-    all: 'Ogni destinatario'
+    all: 'Tutti i destinatari'
   field:
     from: Da
     to: A
@@ -587,21 +587,21 @@ it:
     raw: 'Scarica il .eml'
   dev:
     marker: dev
-    title: "Casella di posta per sviluppo — non parte dell'applicazione"
-    intro: 'Uno strumento di sviluppo e test, assente in produzione. Mostra le mail inviate da questa applicazione, le più recenti per prime; nessuna di esse ha lasciato la macchina. Gli utenti reali ricevono le loro nella propria casella di posta.'
-    purge: 'Svuota la casella di posta'
-    purge_confirm: 'Ogni mail nella casella di posta sarà eliminata.'
+    title: "Casella email di sviluppo — non fa parte dell'applicazione"
+    intro: "Uno strumento di sviluppo e test, assente in produzione. Mostra le email inviate da quest'applicazione, le più recenti per prime; nessuna ha lasciato la macchina. Gli utenti reali ricevono le loro nella propria casella."
+    purge: 'Svuota la casella'
+    purge_confirm: 'Tutte le email nella casella verranno eliminate.'
 
 pt_BR:
-  empty: 'Nenhum e-mail ainda.'
+  empty: 'Nenhum e-mail por enquanto.'
   back: Mails
-  body_not_kept: 'Seu corpo não foi mantido — um e-mail contendo um link ou um código nunca é.'
+  body_not_kept: 'Seu conteúdo não foi mantido — o de um e-mail com link ou código nunca é.'
   status:
     sent: Enviado
     failed: Falhou
-    dropped: 'Não enviado, nenhum destinatário recebe o e-mail'
+    dropped: 'Não enviado, nenhum destinatário recebeu e-mail'
     pending: 'Envio interrompido'
-  not_found: 'Este e-mail não está mais na caixa de entrada.'
+  not_found: 'Este e-mail não está mais na caixa.'
   no_subject: '(sem assunto)'
   no_name: '(sem nome)'
   filter:
@@ -620,94 +620,94 @@ pt_BR:
     raw: 'Baixar o .eml'
   dev:
     marker: dev
-    title: 'Caixa de entrada de desenvolvimento — não faz parte do aplicativo'
-    intro: 'Uma ferramenta de desenvolvimento e teste, ausente na produção. Mostra os e-mails que esta aplicação enviou, do mais novo para o mais antigo; nenhum deles saiu da máquina. Usuários reais recebem os seus na própria caixa de entrada.'
-    purge: 'Esvaziar a caixa de entrada'
-    purge_confirm: 'Todo e-mail na caixa de entrada será deletado.'
+    title: 'Caixa de e-mail de desenvolvimento — não faz parte do aplicativo'
+    intro: 'Uma ferramenta de desenvolvimento e teste, ausente em produção. Ela mostra os e-mails enviados por este aplicativo, os mais recentes primeiro; nenhum saiu da máquina. Os verdadeiros usuários recebem os seus na própria caixa.'
+    purge: 'Esvaziar a caixa'
+    purge_confirm: 'Todos os e-mails da caixa serão excluídos.'
 
 tr:
-  empty: 'Henüz mail yok.'
+  empty: 'Şu an için hiç e-posta yok.'
   back: Mails
-  body_not_kept: 'Gövdesi saklanmadı — bir bağlantı veya kod taşıyan bir e-posta asla saklanmaz.'
+  body_not_kept: 'İçeriği korunmadı — bir bağlantı veya kod içeren bir e-posta asla korunmaz.'
   status:
     sent: Gönderildi
     failed: Başarısız
-    dropped: 'Gönderilmedi, alıcı e-postayı almadı'
+    dropped: 'Gönderilmedi, hiçbir alıcı e-posta almıyor'
     pending: 'Gönderim kesildi'
-  not_found: 'Bu mail artık posta kutusunda yok.'
-  no_subject: '(konu yok)'
-  no_name: '(isim yok)'
+  not_found: 'Bu e-posta artık kutuda yok.'
+  no_subject: (konusuz)
+  no_name: (isimsiz)
   filter:
-    all: 'Her alıcı'
+    all: 'Tüm alıcılar'
   field:
     from: Kimden
     to: Kime
     cc: Cc
-    delivered_to: 'Gönderildiği yer'
+    delivered_to: 'Teslim edildi'
     date: Tarih
-    reply_to: Yanıtla
+    reply_to: Cevapla
     status: Durum
     links: Bağlantılar
-    attachments: Ekler
+    attachments: Eklentiler
   action:
-    raw: '.eml dosyasını indir'
+    raw: '.eml olarak indir'
   dev:
     marker: geliştirici
-    title: 'Geliştirme posta kutusu — uygulamanın parçası değil'
-    intro: 'Üretimde bulunmayan bir geliştirme ve test aracı. Bu uygulamanın gönderdiği mailleri gösterir, en yenisi en üstte; hiçbiri makineden çıkmadı. Gerçek kullanıcılar kendi posta kutularında maillerini alır.'
-    purge: 'Posta kutusunu boşalt'
-    purge_confirm: 'Posta kutusundaki her mail silinecek.'
+    title: 'Geliştirme posta kutusu — uygulamanın bir parçası değil'
+    intro: 'Üretimde olmayan bir geliştirme ve test aracıdır. Bu uygulama tarafından gönderilen e-postaları, en yenilerinden başlayarak gösterir; hiçbiri makineden çıkmadı. Gerçek kullanıcılar kendi kutularında alacaklar.'
+    purge: 'Kutuyu boşalt'
+    purge_confirm: 'Kutudaki tüm e-postalar silinecektir.'
 
 vi:
-  empty: 'Chưa có thư nào.'
+  empty: 'Hiện tại không có email nào.'
   back: Mails
-  body_not_kept: 'Nội dung của nó không được giữ lại — một email chứa liên kết hoặc mã thì không bao giờ được giữ lại.'
+  body_not_kept: 'Nội dung của nó không được lưu — nội dung của một email có chứa liên kết hoặc mã sẽ không bao giờ được lưu.'
   status:
     sent: 'Đã gửi'
-    failed: 'Gửi không thành công'
-    dropped: 'Không gửi, không có người nhận nào nhận được email'
-    pending: 'Gửi bị ngắt quãng'
-  not_found: 'Thư này không còn trong hộp thư.'
+    failed: 'Gửi thất bại'
+    dropped: 'Chưa gửi, không có người nhận nào nhận được email'
+    pending: 'Gửi bị gián đoạn'
+  not_found: 'Email này không còn trong hộp thư.'
   no_subject: '(không có tiêu đề)'
   no_name: '(không có tên)'
   filter:
-    all: 'Mọi người nhận'
+    all: 'Tất cả người nhận'
   field:
     from: Từ
     to: Đến
     cc: Cc
-    delivered_to: 'Đã gửi đến'
+    delivered_to: 'Đã giao cho'
     date: Ngày
-    reply_to: 'Phản hồi đến'
+    reply_to: 'Trả lời đến'
     status: 'Trạng thái'
     links: 'Liên kết'
-    attachments: 'Tệp đính kèm'
+    attachments: 'Tài liệu đính kèm'
   action:
     raw: 'Tải xuống .eml'
   dev:
     marker: dev
-    title: 'Hộp thư phát triển — không phải là một phần của ứng dụng'
-    intro: 'Một công cụ phát triển và thử nghiệm, không có trong môi trường sản xuất. Nó hiển thị các thư mà ứng dụng này đã gửi, mới nhất ở trên cùng; không thư nào đã rời khỏi máy. Người dùng thực nhận thư của họ trong hộp thư của riêng họ.'
-    purge: 'Làm trống hộp thư'
-    purge_confirm: 'Mọi thư trong hộp thư sẽ bị xóa.'
+    title: 'Hộp thư phát triển — không phải một phần của ứng dụng'
+    intro: 'Một công cụ phát triển và kiểm tra, không có trong sản xuất. Nó hiển thị các email được gửi bởi ứng dụng này, từ mới nhất trước; không có email nào rời khỏi máy. Người dùng thực nhận được email của họ trong hộp thư riêng.'
+    purge: 'Xóa hộp thư'
+    purge_confirm: 'Tất cả email trong hộp thư sẽ bị xóa.'
 
 id:
-  empty: 'Belum ada email.'
+  empty: 'Belum ada email saat ini.'
   back: Mails
-  body_not_kept: 'Isi tidak disimpan — email yang membawa tautan atau kode tidak pernah disimpan.'
+  body_not_kept: 'Isi tidak disimpan — isi email yang berisi tautan atau kode tidak pernah disimpan.'
   status:
     sent: Terkirim
     failed: Gagal
     dropped: 'Tidak terkirim, tidak ada penerima yang menerima email'
     pending: 'Pengiriman terputus'
-  not_found: 'Email ini sudah tidak ada di kotak masuk.'
-  no_subject: '(tidak ada subjek)'
-  no_name: '(tidak ada nama)'
+  not_found: 'Email ini sudah tidak ada di kotak.'
+  no_subject: '(tanpa subjek)'
+  no_name: '(tanpa nama)'
   filter:
-    all: 'Setiap penerima'
+    all: 'Semua penerima'
   field:
     from: Dari
-    to: Kepada
+    to: Ke
     cc: Cc
     delivered_to: 'Dikirim ke'
     date: Tanggal
@@ -719,25 +719,25 @@ id:
     raw: 'Unduh .eml'
   dev:
     marker: dev
-    title: 'Kotak masuk pengembangan — bukan bagian dari aplikasi'
-    intro: 'Alat pengembangan dan pengujian, tidak ada dalam produksi. Ini menunjukkan email yang dikirim aplikasi ini, terbaru terlebih dahulu; tidak ada yang meninggalkan mesin. Pengguna nyata menerima email mereka di kotak masuk mereka sendiri.'
-    purge: 'Kosongkan kotak masuk'
-    purge_confirm: 'Setiap email di kotak masuk akan dihapus.'
+    title: 'Kotak email pengembangan — tidak bagian dari aplikasi'
+    intro: 'Sebuah alat pengembangan dan pengujian, tidak ada di produksi. Ini menunjukkan email yang dikirim oleh aplikasi ini, yang terbaru terlebih dahulu; tidak ada yang meninggalkan mesin. Pengguna nyata menerima email mereka di kotak mereka sendiri.'
+    purge: 'Kosongkan kotak'
+    purge_confirm: 'Semua email di kotak akan dihapus.'
 
 nl:
-  empty: 'Nog geen mail.'
+  empty: 'Geen e-mail op dit moment.'
   back: Mails
-  body_not_kept: 'Het lichaam werd niet bewaard — een e-mail met een link of een code wordt nooit bewaard.'
+  body_not_kept: 'De inhoud is niet bewaard — die van een e-mail met een link of code wordt nooit bewaard.'
   status:
     sent: Verzonden
     failed: Mislukt
     dropped: 'Niet verzonden, geen ontvanger ontvangt e-mail'
     pending: 'Verzending onderbroken'
-  not_found: 'Deze mail bevindt zich niet meer in de mailbox.'
-  no_subject: '(geen onderwerp)'
-  no_name: '(geen naam)'
+  not_found: 'Deze e-mail is niet meer in de inbox.'
+  no_subject: '(zonder onderwerp)'
+  no_name: '(zonder naam)'
   filter:
-    all: 'Elke ontvanger'
+    all: 'Alle ontvangers'
   field:
     from: Van
     to: Aan
@@ -749,10 +749,10 @@ nl:
     links: Links
     attachments: Bijlagen
   action:
-    raw: 'Download de .eml'
+    raw: 'Download .eml'
   dev:
     marker: dev
     title: 'Ontwikkelingsmailbox — maakt geen deel uit van de applicatie'
-    intro: 'Een ontwikkelings- en testtool, afwezig in productie. Het toont de mails die deze applicatie heeft verzonden, nieuwste eerst; geen van hen heeft de machine verlaten. Echte gebruikers ontvangen hun mails in hun eigen mailbox.'
-    purge: 'Maak de mailbox leeg'
-    purge_confirm: 'Elke mail in de mailbox zal worden verwijderd.'
+    intro: 'Een ontwikkelings- en testtool, afwezig in productie. Het toont de e-mails verzonden door deze applicatie, de meest recente eerst; geen enkele heeft de machine verlaten. Echte gebruikers ontvangen de hunne in hun eigen inbox.'
+    purge: 'Leeg de inbox'
+    purge_confirm: 'Alle e-mails in de inbox worden verwijderd.'

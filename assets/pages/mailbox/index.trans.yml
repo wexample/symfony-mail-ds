@@ -39,7 +39,7 @@ ko:
   page_icon: 'ph:bold/envelope-simple'
 
 bn:
-  page_title: মেইলবক্স
+  page_title: 'মেইল বক্স'
   page_icon: 'ph:bold/envelope-simple'
 
 th:
@@ -47,7 +47,7 @@ th:
   page_icon: 'ph:bold/envelope-simple'
 
 de:
-  page_title: Postfach
+  page_title: Posteingang
   page_icon: 'ph:bold/envelope-simple'
 
 fi:
@@ -59,15 +59,15 @@ ru:
   page_icon: 'ph:bold/envelope-simple'
 
 pl:
-  page_title: 'Skrzynka odbiorcza'
+  page_title: 'Skrzynka pocztowa'
   page_icon: 'ph:bold/envelope-simple'
 
 es:
-  page_title: 'Bandeja de entrada'
+  page_title: Buzón
   page_icon: 'ph:bold/envelope-simple'
 
 it:
-  page_title: 'Casella di posta'
+  page_title: Posta
   page_icon: 'ph:bold/envelope-simple'
 
 pt_BR:
@@ -83,7 +83,7 @@ vi:
   page_icon: 'ph:bold/envelope-simple'
 
 id:
-  page_title: 'Kotak Surat'
+  page_title: 'Kotak surat'
   page_icon: 'ph:bold/envelope-simple'
 
 nl:
