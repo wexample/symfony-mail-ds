@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-mail-ds",
   "description": "Design-system screens for symfony-mail: the development mailbox",
-  "version": "2.2.47",
+  "version": "2.2.48",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -18,7 +18,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=63.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
     "wexample/symfony-loader": ">=39.0.0",
     "wexample/symfony-mail": ">=5.0.0",
     "symfony/security-http": "^7.4 || ^8.0",
