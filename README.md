@@ -1,6 +1,6 @@
 # symfony-mail-ds
 
-Version: 3.0.0
+Version: 3.0.1
 
 Design-system screens for symfony-mail: the development mailbox
 
